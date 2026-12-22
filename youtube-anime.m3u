@@ -95,3 +95,6 @@ https://www.youtube.com/live/jqqNY76ds6M
 
 #EXTINF:-1 tvg-logo="" group-title="Entretenimento",LHT [No 24/7]
 https://www.youtube.com/@lhthn/live
+
+#EXTINF:-1 tvg-id="kawaii-metal" tvg-name="Kawaii Metal Channel" tvg-logo="" group-title="Música",Kawaii Metal Channel
+https://www.youtube.com/playlist?list=PLTBpQfAsk4WI
