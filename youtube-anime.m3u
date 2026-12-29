@@ -3,8 +3,8 @@
 #EXTINF:-1 tvg-logo="" group-title="Infantil, Música",Anileap
 https://www.youtube.com/live/-RogqxfnBdg
 
-#EXTINF:-1 tvg-logo="" group-title="Infantil, Música",KING AMUSEMENT CREATIVE
-https://www.youtube.com/live/D1UobnmbAaI
+#EXTINF:-1 tvg-logo="" group-title="Infantil, Música",HACHI STATION
+https://www.youtube.com/live/vdy0l8dklU8
 
 #EXTINF:-1 tvg-logo="" group-title="Música",LiSA Station
 https://www.youtube.com/live/uKtCNMUSNZ8
@@ -45,8 +45,8 @@ https://www.youtube.com/live/QJXse_NH9Ho
 #EXTINF:-1 tvg-logo="" group-title="Música",BIBI Station
 https://www.youtube.com/live/LEff9-DtwjU
 
-#EXTINF:-1 tvg-logo="" group-title="Música",CityPop Revivals
-https://www.youtube.com/live/H-jgtM-3SvY
+#EXTINF:-1 tvg-logo="" group-title="Música",Miko Ch. Station
+https://www.youtube.com/live/RNSWRjIMAWc
 
 #EXTINF:-1 tvg-logo="" group-title="Música",Creepy Nuts Station
 https://www.youtube.com/live/5y_ZZgojc9E
@@ -98,3 +98,9 @@ https://www.youtube.com/@lhthn/live
 
 #EXTINF:-1 tvg-id="kawaii-metal" tvg-name="Kawaii Metal Channel" tvg-logo="" group-title="Música",Kawaii Metal Channel
 https://www.youtube.com/playlist?list=PLTBpQfAsk4WI
+
+#EXTINF:-1 tvg-logo="" group-title="Música",ReGLOSS Station 1.0
+https://www.youtube.com/live/c_eEe4tdMnA
+
+#EXTINF:-1 tvg-id="Sonic X | Español Latino" tvg-name="Sonic X | Español Latino" tvg-logo="" group-title="Infantil",Sonic X | Español Latino
+https://youtube.com/playlist?list=PLhLIuhReJ4ccUjzA1QHzZ6BeX4DZpnX53&si=CqXAwplDA2wlnYcM
