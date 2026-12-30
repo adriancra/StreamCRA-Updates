@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/adriancra/StreamCRA-Updates/releases/download/v1.5/app-release.apk",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/adriancra/StreamCRA-Updates/releases/download/v1.6/app-release.apk",
   "changelog": "• Corrección del cambio automático de canción en segundo plano.
 • Mejora en la estabilidad de reproducción con pantalla apagada.
 • Nuevo aviso automático.
